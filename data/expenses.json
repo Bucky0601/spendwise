@@ -2609,5 +2609,12 @@
     "description": "Petrol filling (scooty)",
     "amount": 455.01,
     "category": "Transport"
+  },
+  {
+    "id": 1793848470974,
+    "date": "2026-11-01",
+    "description": "Rent Nov 2026 (Noida)",
+    "amount": 24500,
+    "category": "Rent"
   }
 ]
