@@ -2602,5 +2602,12 @@
     "description": "Lunch (office)",
     "amount": 50,
     "category": "Food"
+  },
+  {
+    "id": 1793848359419,
+    "date": "2026-11-05",
+    "description": "Petrol filling (scooty)",
+    "amount": 455.01,
+    "category": "Transport"
   }
 ]
