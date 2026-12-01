@@ -2616,5 +2616,12 @@
     "description": "Rent Nov 2026 (Noida)",
     "amount": 24500,
     "category": "Rent"
+  },
+  {
+    "id": 1796102572025,
+    "date": "2026-12-01",
+    "description": "Rent December 2026 (Noida)",
+    "amount": 24500,
+    "category": "Rent"
   }
 ]
