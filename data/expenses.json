@@ -2623,5 +2623,12 @@
     "description": "Rent December 2026 (Noida)",
     "amount": 24500,
     "category": "Rent"
+  },
+  {
+    "id": 1796131238313,
+    "date": "2026-12-01",
+    "description": "Car cleaning",
+    "amount": 500,
+    "category": "Bills & Utilities"
   }
 ]
