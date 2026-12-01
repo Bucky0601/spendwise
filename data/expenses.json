@@ -2630,5 +2630,12 @@
     "description": "Car cleaning",
     "amount": 500,
     "category": "Bills & Utilities"
+  },
+  {
+    "id": 1796131240206,
+    "date": "2026-12-01",
+    "description": "Car cleaning",
+    "amount": 500,
+    "category": "Bills & Utilities"
   }
 ]
