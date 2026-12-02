@@ -2637,5 +2637,12 @@
     "description": "Car cleaning",
     "amount": 500,
     "category": "Bills & Utilities"
+  },
+  {
+    "id": 1796196236601,
+    "date": "2026-12-02",
+    "description": "DG meter recharge",
+    "amount": 1000,
+    "category": "Bills & Utilities"
   }
 ]
