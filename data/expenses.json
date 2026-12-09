@@ -2644,5 +2644,12 @@
     "description": "DG meter recharge",
     "amount": 1000,
     "category": "Bills & Utilities"
+  },
+  {
+    "id": 1796818807955,
+    "date": "2026-12-09",
+    "description": "Vaccum cleaner",
+    "amount": 3700,
+    "category": "Shopping"
   }
 ]
