@@ -2651,5 +2651,12 @@
     "description": "Vaccum cleaner",
     "amount": 3700,
     "category": "Shopping"
+  },
+  {
+    "id": 1796818869805,
+    "date": "2026-12-09",
+    "description": "Vaseline + boxers",
+    "amount": 867,
+    "category": "Shopping"
   }
 ]
