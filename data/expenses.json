@@ -2658,5 +2658,12 @@
     "description": "Vaseline + boxers",
     "amount": 867,
     "category": "Shopping"
+  },
+  {
+    "id": 1797008538620,
+    "date": "2026-12-11",
+    "description": "Medicine",
+    "amount": 269,
+    "category": "Health"
   }
 ]
