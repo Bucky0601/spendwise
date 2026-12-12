@@ -2665,5 +2665,12 @@
     "description": "Medicine",
     "amount": 269,
     "category": "Health"
+  },
+  {
+    "id": 1797063931232,
+    "date": "2026-12-12",
+    "description": "Dentist",
+    "amount": 1800,
+    "category": "Health"
   }
 ]
