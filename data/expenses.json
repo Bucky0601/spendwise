@@ -2686,5 +2686,12 @@
     "description": "Grocery (flipkart)",
     "amount": 399,
     "category": "Grocery"
+  },
+  {
+    "id": 1797347559431,
+    "date": "2026-12-15",
+    "description": "Iron",
+    "amount": 3616,
+    "category": "Shopping"
   }
 ]
