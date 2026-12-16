@@ -2693,5 +2693,12 @@
     "description": "Iron",
     "amount": 3616,
     "category": "Shopping"
+  },
+  {
+    "id": 1797426615497,
+    "date": "2026-12-16",
+    "description": "Electricity bill home (amazon)",
+    "amount": 915,
+    "category": "Bills & Utilities"
   }
 ]
