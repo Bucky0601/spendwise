@@ -2707,5 +2707,12 @@
     "description": "Tool daal cred",
     "amount": 299,
     "category": "Grocery"
+  },
+  {
+    "id": 1797426764354,
+    "date": "2026-12-16",
+    "description": "Tshirt myntra",
+    "amount": 578,
+    "category": "Shopping"
   }
 ]
