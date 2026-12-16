@@ -2700,5 +2700,12 @@
     "description": "Electricity bill home (amazon)",
     "amount": 915,
     "category": "Bills & Utilities"
+  },
+  {
+    "id": 1797426695442,
+    "date": "2026-12-16",
+    "description": "Tool daal cred",
+    "amount": 299,
+    "category": "Grocery"
   }
 ]
