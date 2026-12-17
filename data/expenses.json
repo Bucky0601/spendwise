@@ -2714,5 +2714,12 @@
     "description": "Tshirt myntra",
     "amount": 578,
     "category": "Shopping"
+  },
+  {
+    "id": 1797512922776,
+    "date": "2026-12-17",
+    "description": "Petrol filling",
+    "amount": 2800.45,
+    "category": "Transport"
   }
 ]
