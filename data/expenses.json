@@ -2728,5 +2728,12 @@
     "description": "Kaanta bai parts and wall clock",
     "amount": 1688,
     "category": "Shopping"
+  },
+  {
+    "id": 1797783042160,
+    "date": "2026-12-20",
+    "description": "Garlic bread",
+    "amount": 160,
+    "category": "Food"
   }
 ]
