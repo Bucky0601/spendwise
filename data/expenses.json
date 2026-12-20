@@ -2721,5 +2721,12 @@
     "description": "Petrol filling",
     "amount": 2800.45,
     "category": "Transport"
+  },
+  {
+    "id": 1797740370676,
+    "date": "2026-12-20",
+    "description": "Kaanta bai parts and wall clock",
+    "amount": 1688,
+    "category": "Shopping"
   }
 ]
