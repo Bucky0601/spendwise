@@ -2742,5 +2742,12 @@
     "description": "Fridge inspection",
     "amount": 249,
     "category": "Bills & Utilities"
+  },
+  {
+    "id": 1797853941018,
+    "date": "2026-12-21",
+    "description": "Filament boxes + silicon tape",
+    "amount": 904,
+    "category": "Shopping"
   }
 ]
