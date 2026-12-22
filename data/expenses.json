@@ -2756,5 +2756,12 @@
     "description": "Wooden pallets (for bed)",
     "amount": 450,
     "category": "Shopping"
+  },
+  {
+    "id": 1797958783957,
+    "date": "2026-12-22",
+    "description": "Farewell gift contribution",
+    "amount": 864,
+    "category": "Other"
   }
 ]
