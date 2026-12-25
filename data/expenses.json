@@ -2777,5 +2777,12 @@
     "description": "Momos",
     "amount": 160,
     "category": "Food"
+  },
+  {
+    "id": 1798167545767,
+    "date": "2026-12-25",
+    "description": "Shiva dhaba",
+    "amount": 440,
+    "category": "Food"
   }
 ]
