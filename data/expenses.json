@@ -2798,5 +2798,12 @@
     "description": "Chicken",
     "amount": 440,
     "category": "Food"
+  },
+  {
+    "id": 1798167706296,
+    "date": "2026-12-24",
+    "description": "Grocery",
+    "amount": 263,
+    "category": "Grocery"
   }
 ]
