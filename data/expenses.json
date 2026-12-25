@@ -2805,5 +2805,12 @@
     "description": "Grocery",
     "amount": 263,
     "category": "Grocery"
+  },
+  {
+    "id": 1798167726206,
+    "date": "2026-12-25",
+    "description": "Grocery (Amazon)",
+    "amount": 248,
+    "category": "Grocery"
   }
 ]
