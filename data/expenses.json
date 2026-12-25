@@ -2770,5 +2770,12 @@
     "description": "Decathlon Jacket (myntra)",
     "amount": 1017,
     "category": "Shopping"
+  },
+  {
+    "id": 1798167519492,
+    "date": "2026-12-24",
+    "description": "Momos",
+    "amount": 160,
+    "category": "Food"
   }
 ]
