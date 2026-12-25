@@ -2784,5 +2784,12 @@
     "description": "Shiva dhaba",
     "amount": 440,
     "category": "Food"
+  },
+  {
+    "id": 1798167572933,
+    "date": "2026-12-24",
+    "description": "Cold drink",
+    "amount": 60,
+    "category": "Food"
   }
 ]
