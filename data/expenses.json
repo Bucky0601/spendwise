@@ -2763,5 +2763,12 @@
     "description": "Farewell gift contribution",
     "amount": 864,
     "category": "Other"
+  },
+  {
+    "id": 1798167496177,
+    "date": "2026-12-24",
+    "description": "Decathlon Jacket (myntra)",
+    "amount": 1017,
+    "category": "Shopping"
   }
 ]
