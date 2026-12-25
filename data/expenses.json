@@ -2791,5 +2791,12 @@
     "description": "Cold drink",
     "amount": 60,
     "category": "Food"
+  },
+  {
+    "id": 1798167631689,
+    "date": "2026-12-24",
+    "description": "Chicken",
+    "amount": 440,
+    "category": "Food"
   }
 ]
