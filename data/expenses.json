@@ -2854,5 +2854,12 @@
     "description": "Petrol filling (scooty)",
     "amount": 413.18,
     "category": "Transport"
+  },
+  {
+    "id": 1798805838348,
+    "date": "2027-01-01",
+    "description": "Sweets , samosa , atta cookies",
+    "amount": 275,
+    "category": "Food"
   }
 ]
