@@ -2868,5 +2868,12 @@
     "description": "Decathlon fleece",
     "amount": 599,
     "category": "Shopping"
+  },
+  {
+    "id": 1798815056884,
+    "date": "2027-01-01",
+    "description": "Medicine punno",
+    "amount": 805,
+    "category": "Health"
   }
 ]
