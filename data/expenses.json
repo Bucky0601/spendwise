@@ -2847,5 +2847,12 @@
     "description": "Cutter (mr. DIY)",
     "amount": 111,
     "category": "Shopping"
+  },
+  {
+    "id": 1798803121064,
+    "date": "2027-01-01",
+    "description": "Petrol filling (scooty)",
+    "amount": 413.18,
+    "category": "Transport"
   }
 ]
