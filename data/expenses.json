@@ -2812,5 +2812,12 @@
     "description": "Grocery (Amazon)",
     "amount": 248,
     "category": "Grocery"
+  },
+  {
+    "id": 1798802902048,
+    "date": "2027-01-01",
+    "description": "Rent January 2027",
+    "amount": 24500,
+    "category": "Rent"
   }
 ]
