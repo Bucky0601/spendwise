@@ -2861,5 +2861,12 @@
     "description": "Sweets , samosa , atta cookies",
     "amount": 275,
     "category": "Food"
+  },
+  {
+    "id": 1798806050786,
+    "date": "2027-01-01",
+    "description": "Decathlon fleece",
+    "amount": 599,
+    "category": "Shopping"
   }
 ]
