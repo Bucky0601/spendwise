@@ -2826,5 +2826,12 @@
     "description": "Car cleaning",
     "amount": 500,
     "category": "Bills & Utilities"
+  },
+  {
+    "id": 1798802971332,
+    "date": "2027-01-01",
+    "description": "Mattress (sleep company)",
+    "amount": 24990,
+    "category": "Shopping"
   }
 ]
