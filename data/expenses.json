@@ -2819,5 +2819,12 @@
     "description": "Rent January 2027",
     "amount": 24500,
     "category": "Rent"
+  },
+  {
+    "id": 1798802919506,
+    "date": "2027-01-01",
+    "description": "Car cleaning",
+    "amount": 500,
+    "category": "Bills & Utilities"
   }
 ]
