@@ -2833,5 +2833,12 @@
     "description": "Mattress (sleep company)",
     "amount": 24990,
     "category": "Shopping"
+  },
+  {
+    "id": 1798803028309,
+    "date": "2027-01-01",
+    "description": "Scooty service",
+    "amount": 1816,
+    "category": "Bills & Utilities"
   }
 ]
