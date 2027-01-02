@@ -2875,5 +2875,12 @@
     "description": "Medicine punno",
     "amount": 805,
     "category": "Health"
+  },
+  {
+    "id": 1798880478764,
+    "date": "2027-01-02",
+    "description": "Car service",
+    "amount": 18000,
+    "category": "Bills & Utilities"
   }
 ]
